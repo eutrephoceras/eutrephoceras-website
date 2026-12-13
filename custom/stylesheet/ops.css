@@ -1,5 +1,47 @@
 @import url("https://edge.opsfet.ch/styles/postmod/style.css");
 
+ul.collage_images {
+  margin: 0;
+  width: 100%;
+}
+
+ul.collage_images li {
+  display: block;
+  height: auto;
+  overflow: hidden;
+  position: relative;
+  width: 20%;
+}
+
+ul.collage_images li a,
+ul.collage_images li a img {
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  object-fit: cover;
+}
+
+ul.collage_images li::before {
+  content: "";
+  float: left;
+  padding-top: 100%;
+}
+
+ul.collage_images li a {
+  display: block;
+  left: 0;
+  top: 0;
+}
+
+ul.collage_images li a > span {
+  height: auto;
+  left: 0;
+  margin: 6px;
+  position: absolute;
+  top: 0;
+  width: auto;
+}
+
 body {
   background: rgb(14.7355%,40.2934%,31.8498%) url("/custom/images/opsfabric.jpg") no-repeat fixed;
   font-family: Helvetica, Arial, sans-serif;
