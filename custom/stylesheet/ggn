@@ -1,0 +1,43 @@
+@import url("https://gazellegames.net/static/styles/layer_cake/style.css");
+
+body {
+    background: rgb(255, 136, 0) url("/custom/images/ggnrust.jpg") no-repeat fixed;
+    background-size: cover;
+}
+
+#logo {
+    background-position-y: 7px;
+}
+
+#header {
+    /*** background: rgb(204, 204, 204) ***/
+    background: rgba(0,0,0,0);
+}
+
+#searchbars {
+    background: rgba(153, 153, 153, 0.8);
+    top: 201px;
+}
+
+#content {
+    width: 1000px;
+    margin: 0 auto;
+    margin-top: 100px;
+    border: 1px solid #222;
+    background: rgba(30, 30, 30, 0.8);
+    padding: 40px 22px;
+    overflow: hidden;
+}
+
+#nav_donate {
+    float: none !important;
+}
+
+.main_column {
+    width: 738px;
+    margin-right: unset;
+}
+
+.thin {
+    width: unset;
+}
